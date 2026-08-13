@@ -165,7 +165,3 @@ venv/
 ```
 
 ---
-
-## 📄 License
-
-Add your preferred license here (e.g., MIT).
